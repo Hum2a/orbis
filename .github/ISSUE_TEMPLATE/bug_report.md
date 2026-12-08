@@ -1,38 +1,37 @@
 ---
 name: Bug report
-about: Create a report to help us improve
-title: '[Bug] '
+about: Something in the globe, map, worker, or schema is wrong
+title: "[Bug] "
 labels: bug
-assignees: ''
+assignees: ""
 ---
 
-## Describe the bug
+## What happened
 
-A clear and concise description of what the bug is.
+A clear description of the bug.
 
-## To Reproduce
+## Steps to reproduce
 
-Steps to reproduce the behavior:
-
-1. Go to '...'
-2. Click on '...'
-3. See error
+1. Start the worker and the web app (or name the deployed origin, with no secrets).
+2. Open `/planet/...`
+3. See the error
 
 ## Expected behavior
 
-What you expected to happen.
-
-## Screenshots
-
-If applicable, add screenshots to help explain your problem.
+What you expected instead.
 
 ## Environment
 
-- OS: [e.g. Windows 11, macOS 14]
-- Browser: [e.g. Chrome 120, Firefox 121]
-- Node version: [e.g. 20.10]
-- Are you using Postgres? [yes/no]
+- OS:
+- Browser:
+- Node version:
+- Postgres configured: yes / no
+- Planet id:
 
-## Additional context
+## Logs
 
-Add any other context about the problem here.
+Worker or browser console output. Redact `DATABASE_URL`, `ADMIN_SECRET`, and API keys.
+
+## Screenshots
+
+If the globe or map is involved, a screenshot helps.

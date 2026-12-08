@@ -1,23 +1,23 @@
 ---
 name: Feature request
 about: Suggest an idea for Orbis
-title: '[Feature] '
+title: "[Feature] "
 labels: enhancement
-assignees: ''
+assignees: ""
 ---
 
-## Is your feature request related to a problem?
+## Problem
 
-A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+What is awkward or missing? For example: the planet page only plants oak, even though the worker accepts other species.
 
-## Describe the solution you'd like
+## Proposal
 
-A clear and concise description of what you want to happen.
+What should change, and who it is for (player, operator, contributor).
 
-## Describe alternatives you've considered
+## Alternatives
 
-Any alternative solutions or features you've considered.
+Other approaches you considered.
 
-## Additional context
+## Context
 
-Add any other context, mockups, or screenshots about the feature request here.
+Mockups, message sketches, or links. Keep secrets out.
