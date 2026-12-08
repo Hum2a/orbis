@@ -1,44 +1,40 @@
 # Contributing to Orbis
 
-Thank you for your interest in contributing! 🌍
+Thanks for helping improve the planet. By participating you agree to the [Code of Conduct](CODE_OF_CONDUCT.md).
 
-## How to Contribute
+## Bugs and ideas
 
-### Reporting Bugs
+- Search [open issues](https://github.com/Hum2a/orbis/issues) before opening another.
+- Use the [bug report](ISSUE_TEMPLATE/bug_report.md) or [feature request](ISSUE_TEMPLATE/feature_request.md) template.
+- For a vulnerability, follow [SECURITY.md](SECURITY.md). Do not include exploit detail in a public issue.
 
-1. Check if the bug has already been reported in [Issues](#)
-2. If not, open a new issue using the [Bug report template](.github/ISSUE_TEMPLATE/bug_report.md)
-3. Include steps to reproduce, expected vs actual behavior, and your environment
+## Pull requests
 
-### Suggesting Features
+1. Branch from `master`.
+2. Keep the change focused. Documentation-only work does not need a drive-by refactor.
+3. Run `npm run build` when you touch TypeScript, and `npm run dev` plus `npm run dev:worker` when the behaviour is visible in the app.
+4. Describe what changed and why. Link issues with `Fixes #123` when the pull request closes them.
 
-1. Open an issue using the [Feature request template](.github/ISSUE_TEMPLATE/feature_request.md)
-2. Describe the feature and why it would be useful
-3. Consider opening a discussion first for larger changes
+The default branch is `master`. CI builds the web workspace on pull requests.
 
-### Pull Requests
+## Local setup
 
-1. Create a [feature branch](https://github.com/github/docs/blob/main/CONTRIBUTING.md#pull-request-process) from `main`
-2. Make your changes
-3. Ensure the project builds: `npm run build`
-4. Run the dev server if relevant: `npm run dev` and `npm run dev:worker`
-5. Submit a PR with a clear description of what changed and why
-6. Link any related issues
-
-## Development Setup
+See [docs/development.md](../docs/development.md). Short version:
 
 ```bash
 npm install
-npm run dev:worker   # Terminal 1
-npm run dev          # Terminal 2
+npm run dev:worker   # terminal 1
+npm run dev          # terminal 2
 ```
 
-## Code Style
+## Code style
 
-- Use TypeScript
-- Follow existing patterns in the codebase
-- Keep commits focused and atomic
+- TypeScript, with shared domain types in `@orbis/shared` only.
+- Match the file you are editing: two-space indent, named exports where the neighbours use them.
+- Validate client WebSocket payloads with the existing Zod schemas.
+- SQL goes through the Neon tagged-template helper. Do not concatenate SQL strings.
+- Do not commit `.env.local`, `.dev.vars`, or lockfile-unrelated build output.
 
-## Questions?
+## Questions
 
-Open a [Discussion](https://github.com/YOUR_USERNAME/orbis/discussions) or an issue.
+Open a [discussion](https://github.com/Hum2a/orbis/discussions) or an issue. Maintainer: [Humza Butt (@Hum2a)](https://github.com/Hum2a).
