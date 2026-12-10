@@ -3,10 +3,10 @@
  * Falls back to no-op for local dev without DB.
  */
 
-import { neon } from "@neondatabase/serverless";
+import { neon, type NeonQueryFunction } from "@neondatabase/serverless";
 
 export interface DbClient {
-  sql: ReturnType<typeof neon>;
+  sql: NeonQueryFunction<false, false>;
 }
 
 export function getDb(connectionString?: string): DbClient | null {

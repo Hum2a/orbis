@@ -2,6 +2,7 @@
  * Orbis Worker - routes HTTP and WebSocket to Planet Durable Objects.
  */
 
+import { SnapshotMessageSchema } from "@orbis/shared";
 import { PlanetDO } from "./PlanetDO";
 
 export { PlanetDO };
@@ -39,7 +40,17 @@ export default {
           if (subpath?.includes("snapshot")) {
             return res;
           }
-          const data = await res.json();
+          let body: unknown;
+          try {
+            body = await res.json();
+          } catch {
+            return new Response("Invalid planet state", { status: 502 });
+          }
+          const parsed = SnapshotMessageSchema.safeParse(body);
+          if (!parsed.success) {
+            return new Response("Invalid planet state", { status: 502 });
+          }
+          const data = parsed.data;
           return Response.json({
             planetId: data.planetId,
             name: `Planet ${planetId}`,
