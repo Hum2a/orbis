@@ -40,7 +40,13 @@ export default {
           if (subpath?.includes("snapshot")) {
             return res;
           }
-          const parsed = SnapshotMessageSchema.safeParse(await res.json());
+          let body: unknown;
+          try {
+            body = await res.json();
+          } catch {
+            return new Response("Invalid planet state", { status: 502 });
+          }
+          const parsed = SnapshotMessageSchema.safeParse(body);
           if (!parsed.success) {
             return new Response("Invalid planet state", { status: 502 });
           }
