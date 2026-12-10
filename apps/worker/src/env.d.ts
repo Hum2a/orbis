@@ -1,6 +1,6 @@
 /// <reference types="@cloudflare/workers-types" />
 
-export interface Env {
+interface Env {
   PLANET_DO: DurableObjectNamespace;
   DEFAULT_PLANET_ID?: string;
   DATABASE_URL?: string;

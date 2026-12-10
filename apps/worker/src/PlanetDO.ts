@@ -22,7 +22,6 @@ import {
   IntentBuildSchema,
   ClientMessageSchema,
 } from "@orbis/shared";
-import type { DbClient } from "./db";
 import { neon } from "@neondatabase/serverless";
 import {
   ensurePlanet,

@@ -54,7 +54,7 @@ There is no hosted demo in this repository. Run it locally with the steps below.
 
 ### Prerequisites
 
-- Node.js 20 (CI uses 20)
+- Node.js 20.19+ (CI uses 20) for the web build. Wrangler 4 needs Node.js 22.12+ to run or deploy the worker.
 - npm 10+
 - Optional: a [Neon](https://neon.tech) Postgres database and `psql`
 - Optional: a [NASA API key](https://api.nasa.gov/) for the daily Earth image

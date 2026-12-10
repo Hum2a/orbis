@@ -19,8 +19,8 @@ export const SnapshotMessageSchema = z.object({
   planetId: z.string(),
   snapshotVersion: z.number(),
   serverTime: z.number(),
-  tiles: z.record(z.any()),
-  entities: z.record(z.any()),
+  tiles: z.record(z.string(), z.any()),
+  entities: z.record(z.string(), z.any()),
 });
 
 export const DiffMessageSchema = z.object({
